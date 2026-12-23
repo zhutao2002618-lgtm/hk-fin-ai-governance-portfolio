@@ -1,0 +1,13 @@
+case_id,submission_date,client_risk_tier,product_risk_tier,client_horizon_yrs,product_lockin_yrs,fna_signed,disclosure_signed,callback_completed,premium_hkd
+SYN-2026-001,2026-10-02,3,3,10,10,Yes,Yes,Yes,60000
+SYN-2026-002,2026-10-05,1,4,3,5,Yes,Yes,No,250000
+SYN-2026-003,2026-10-08,2,2,5,5,Yes,Yes,Yes,45000
+SYN-2026-004,2026-10-11,4,3,15,10,Yes,Yes,Yes,120000
+SYN-2026-005,2026-10-14,3,3,8,5,Yes,No,Yes,80000
+SYN-2026-006,2026-10-18,2,1,5,3,Yes,Yes,Yes,36000
+SYN-2026-007,2026-10-21,5,4,10,8,Yes,Yes,Yes,150000
+SYN-2026-008,2026-10-25,2,3,4,5,Yes,Yes,Yes,95000
+SYN-2026-009,2026-11-01,3,2,10,5,Yes,Yes,Yes,50000
+SYN-2026-010,2026-11-04,4,4,10,10,Yes,Yes,No,110000
+SYN-2026-011,2026-11-09,3,3,7,5,Yes,Yes,Yes,72000
+SYN-2026-012,2026-11-15,2,2,6,5,No,Yes,Yes,40000
